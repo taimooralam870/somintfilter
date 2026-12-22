@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><!-- Remove only after legal clearance -->
+<title>Wafadar Tobacco | Company information | Adults 18+</title>
+<meta name="description" content="Company and product information for adults aged 18 and over.">
+<meta name="theme-color" content="#0a1f13">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:Manrope;src:url(fonts/manrope.woff2) format("woff2");font-weight:400 800;font-display:swap}
+@font-face{font-family:"Noto Nastaliq Urdu";src:url(fonts/nastaliq.woff2) format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+200C-200E,U+FB50-FDFF,U+FE70-FEFC}
+:root{--ink:#10231a;--deep:#0a1f13;--paper:#fbfbf9;--soft:#eceee8;--accent:#d9b25f;--muted:#55635a;--line:#d3d8cf}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%}
+body{font:17px/1.6 Manrope,system-ui,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper)}
+[dir=rtl] body{font-family:"Noto Nastaliq Urdu",Manrope,"Jameel Noori Nastaleeq",Tahoma,sans-serif;line-height:2.3}
+a{color:inherit}
+img{display:block;max-width:100%;height:auto}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid #b98a2c;outline-offset:3px}
+.wrap{width:min(1240px,100% - 48px);margin-inline:auto}
+.warn{background:#fff;color:#000;border-bottom:3px solid #000;text-align:center;font-weight:800;padding:10px 20px;text-wrap:balance}
+header{position:sticky;top:0;background:var(--deep);color:#fff;z-index:5}
+header .wrap{display:flex;align-items:center;gap:12px 32px;min-height:68px}
+.logo{display:flex;align-items:center;gap:12px;font-weight:800;font-size:18px;text-decoration:none;margin-inline-end:auto;white-space:nowrap}
+.logo svg{width:46px;height:25px;flex:none}
+nav{display:flex;gap:32px}
+nav a{text-decoration:none;font-weight:600;font-size:16px;padding-block:10px;white-space:nowrap}
+nav a:hover{color:var(--accent)}
+.lang,.menu{border:1px solid rgba(255,255,255,.45);background:none;color:inherit;border-radius:999px;min-height:44px;padding:0 18px;white-space:nowrap;line-height:1.5}
+.lang:hover,.menu:hover{border-color:#fff}
+.menu{display:none}
+.hero{background:radial-gradient(ellipse 60% 75% at 68% 48%,#2c6243,transparent),var(--deep);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);align-items:center;gap:24px;min-height:min(720px,calc(100svh - 118px));padding-block:32px}
+[dir=rtl] .hero{background:radial-gradient(ellipse 60% 75% at 32% 48%,#2c6243,transparent),var(--deep)}
+.hero img{width:108%;max-width:none;margin-inline:-2% -6%}
+h1{font-size:clamp(46px,6vw,88px);line-height:1;font-weight:700;letter-spacing:-.04em}
+h1 span{display:block}
+.hero p{max-width:36ch;margin-block:24px 32px;color:#d3ddd5;font-size:18px}
+.btn{display:inline-flex;align-items:center;min-height:52px;background:var(--accent);color:#1a1306;font-weight:700;border-radius:999px;padding:0 28px;text-decoration:none;transition:background .2s}
+.btn:hover{background:#ebca80}
+section{padding-block:clamp(72px,10vw,136px)}
+h2{font-size:clamp(34px,5vw,60px);line-height:1.06;margin-bottom:22px;font-weight:700;letter-spacing:-.035em;text-wrap:balance}
+section p{max-width:58ch}
+.intro{padding-bottom:clamp(44px,6vw,80px)}
+.intro .wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 64px;align-items:end}
+.intro h2{margin:0}
+.product{background:var(--bg);color:var(--fg);overflow:hidden}
+.product .wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,6vw,96px);align-items:center;padding-block:clamp(36px,5vw,72px)}
+.product:nth-child(even) img{order:2}
+.product img{width:100%}
+h3{font-size:clamp(46px,7vw,92px);line-height:1;font-weight:700;letter-spacing:-.045em;margin-bottom:28px}
+dl{border-top:1px solid var(--rule)}
+dl div{display:grid;grid-template-columns:130px minmax(0,1fr);gap:16px;padding-block:16px;border-bottom:1px solid var(--rule)}
+dt{opacity:.8}
+dd{margin:0;font-weight:700}
+.product p{margin-top:18px}
+.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,6vw,96px);align-items:center}
+.split p+p{margin-top:16px}
+.alt{background:var(--soft)}
+.health{background:#fff;border-block:4px solid #000;color:#000}
+.health .split{align-items:start}
+.health ul{padding:0;list-style:none;border-top:2px solid #000}
+.health li{padding-block:18px;border-bottom:1px solid #000;font-weight:700;font-size:clamp(18px,1.8vw,22px);line-height:1.4}
+#faq .split{grid-template-columns:minmax(0,2fr) minmax(0,3fr);align-items:start}
+details{border-bottom:1px solid #bfc7bb}
+summary{font-weight:700;cursor:pointer;padding-block:20px;display:flex;justify-content:space-between;gap:20px;list-style:none;font-size:18px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font:400 26px/1 Manrope,sans-serif;flex:none}
+details[open] summary::after{content:"–"}
+details p{padding-bottom:22px}
+#contact{background:var(--deep);color:#fff;padding-bottom:64px}
+.contact{display:grid;grid-template-columns:auto auto auto;justify-content:space-between;gap:32px;margin-top:48px}
+.contact span{display:block;color:#b9c7bd}
+.contact a,.contact strong{font-size:clamp(19px,2vw,25px);font-weight:700;overflow-wrap:anywhere}
+.contact a{display:inline-block;padding-block:6px;text-decoration-thickness:1px;text-underline-offset:6px}
+.contact a:hover{color:var(--accent)}
+footer{background:var(--deep);color:#c6d2c9;padding-block:0 40px;font-size:15px}
+footer .wrap{border-top:1px solid rgba(255,255,255,.2);padding-top:28px}
+footer p+p{margin-top:8px}
+footer strong{color:#fff}
+.foot-contact{display:flex;flex-wrap:wrap;gap:4px 20px;align-items:center;max-width:none}
+.foot-contact a,.answer a{padding-block:6px;text-underline-offset:4px}
+.wa{gap:12px;margin-top:40px;background:#25d366;color:#06230f}
+.wa:hover{background:#4be085}
+.wa svg{width:26px;height:26px}
+.answer{display:flex;flex-wrap:wrap;gap:4px 24px;padding-bottom:22px;font-weight:700}
+.float{position:fixed;inset-block-end:max(18px,env(safe-area-inset-bottom));inset-inline-end:18px;z-index:4;display:flex;align-items:center;gap:10px;min-height:56px;padding:0 20px 0 16px;border-radius:999px;background:#25d366;color:#06230f;font-weight:800;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.28);transition:background .2s}
+[dir=rtl] .float{padding:0 16px 0 20px}
+.float:hover{background:#4be085}
+.float svg{width:30px;height:30px}
+.float[hidden]{display:none}
+[dir=rtl] :is(h1,h2,h3){line-height:1.9;letter-spacing:0}
+[dir=rtl] h1{font-size:clamp(36px,4.6vw,64px)}
+[dir=rtl] h2{font-size:clamp(28px,3.8vw,46px)}
+[dir=rtl] h3{font-size:clamp(38px,5vw,66px);margin-bottom:12px}
+[dir=rtl] .health li{line-height:2.2}
+@media(max-width:860px){
+ .wrap{width:calc(100% - 40px)}
+ .js .menu{display:block}
+ header .wrap{gap:10px;flex-wrap:wrap}
+ .logo{font-size:16px;gap:9px}.logo svg{width:38px}
+ .lang,.menu{padding-inline:14px;font-size:15px}
+ nav{order:3;width:100%;flex-direction:column;gap:0;padding-bottom:16px}
+ .js nav:not(.open){display:none}
+ nav a{padding-block:12px;border-top:1px solid rgba(255,255,255,.16);font-size:18px}
+ .hero .wrap,.intro .wrap,.split,#faq .split,.contact{grid-template-columns:minmax(0,1fr)}
+ .hero,[dir=rtl] .hero{background:radial-gradient(ellipse 100% 48% at 50% 72%,#2c6243,transparent),var(--deep)}
+ .hero .wrap{min-height:0;gap:8px;padding-block:40px 28px}
+ h1{font-size:clamp(50px,16vw,84px)}
+ .hero p{margin-block:18px 24px}
+ .hero img{width:calc(100% + 32px);margin-inline:-16px}
+ .product .wrap{grid-template-columns:minmax(0,1fr);gap:12px;padding-block:28px 56px}
+ .product:nth-child(even) img{order:0}
+ .product img{max-width:480px;margin-inline:auto}
+ h3{margin-bottom:20px}
+ dl div{grid-template-columns:104px minmax(0,1fr)}
+ .contact{gap:24px;margin-top:32px}
+ .float,[dir=rtl] .float{width:56px;padding:0;justify-content:center}
+ .float span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+}
+@media(prefers-reduced-motion:no-preference){
+ .hero img{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+ @keyframes rise{from{transform:translateY(36px)}}
+ @supports(animation-timeline:view()){.product img,.split img{animation:drift linear both;animation-timeline:view();animation-range:entry 0% cover 45%}@keyframes drift{from{transform:translateY(56px) scale(.95)}}}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wt" viewBox="98 68 534 282"><path fill="#cf9f4f" d="M100 72h80l50 113 45-90 32 60-85 190ZM365 72h70L318 345l-43-90Z"/><path fill="currentColor" d="M445 72h183v66H515l-95 200-43-78 53-112h-18Z"/></symbol><symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.900-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.9 1-1.1 2.200-.3 3.6a10.5 10.5 0 0 0 5 4.4c1.900.7 2.600.7 3.500.5.6-.1 1.500-.6 1.700-1.200.2-.6.2-1.100.2-1.200-.1-.1-.3-.2-.5-.3Z"/></symbol></svg>
+
+<div class="warn" data-t="warning">WARNING: Tobacco is harmful to health. Nicotine is addictive.</div>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#home"><svg viewBox="0 0 534 282" aria-hidden="true"><use href="#wt"/></svg><span data-c="brand"></span></a>
+    <nav id="nav" aria-label="Main">
+      <a href="#products" data-t="navProducts"></a>
+      <a href="#about" data-t="navAbout"></a>
+      <a href="#health" data-t="navHealth"></a>
+      <a href="#faq" data-t="navFaq"></a>
+      <a href="#contact" data-t="navContact"></a>
+    </nav>
+    <button type="button" class="lang" data-lang></button>
+    <button type="button" class="menu" aria-expanded="false" aria-controls="nav" data-t="menu"></button>
+  </div>
+</header>
+
+<main>
+  <div class="hero" id="home">
+    <div class="wrap">
+      <div>
+        <h1 id="names"></h1>
+        <p data-t="heroText"></p>
+        <a class="btn" href="#products" data-t="heroBtn"></a>
+      </div>
+      <img src="images/hero.webp" width="1600" height="1200" fetchpriority="high" data-alt="heroAlt" alt="">
+    </div>
+  </div>
+
+  <section id="products" class="intro">
+    <div class="wrap"><h2 data-t="productsTitle"></h2><p data-t="productsText"></p></div>
+  </section>
+  <div id="list"></div>
+
+  <section id="filter" class="alt">
+    <div class="wrap split">
+      <img src="images/inside.webp" width="1300" height="1000" loading="lazy" data-alt="filterAlt" alt="">
+      <div><h2 data-t="filterTitle"></h2><p data-t="filterText"></p><p><strong data-t="filterNote"></strong></p></div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap split"><h2 data-t="aboutTitle"></h2><p data-t="aboutText"></p></div>
+  </section>
+
+  <section id="health" class="health">
+    <div class="wrap split"><h2 data-t="healthTitle"></h2><ul id="healthList"></ul></div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap split"><h2 data-t="navFaq"></h2><div id="faqs"></div></div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <h2 data-t="navContact"></h2>
+      <p data-t="contactText"></p>
+      <div class="contact">
+        <div><span data-t="lblPhone"></span><a data-href="tel"><bdi dir="ltr" data-c="phone"></bdi></a></div>
+        <div><span data-t="lblEmail"></span><a data-href="mail"><bdi dir="ltr" data-c="email"></bdi></a></div>
+        <div><span data-t="lblAddress"></span><strong data-t="address"></strong></div>
+      </div>
+      <a class="btn wa" data-href="wa" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg><span data-t="waBtn"></span></a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong data-t="warning"></strong></p>
+    <p class="foot-contact"><span data-t="navContact"></span> <a data-href="tel"><bdi dir="ltr" data-c="phone"></bdi></a> <a data-href="mail"><bdi dir="ltr" data-c="email"></bdi></a> <a data-href="wa" target="_blank" rel="noopener" data-t="wa"></a></p>
+    <p data-t="privacyText"></p>
+    <p>© <span id="year"></span> <span data-c="brand"></span> · <span data-t="adults"></span> · <span data-t="noSale"></span></p>
+  </div>
+</footer>
+
+<a class="float" data-href="wa" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg><span data-t="wa"></span></a>
+
+<script>
+/* ========= 1. COMPANY DETAILS ========= */
+const CONFIG = {
+  brand: "Wafadar Tobacco",
+  email: "wafadartobacco@gmail.com",
+  phone: "+92 300 025 9087",
+  whatsapp: "923000259087" // country code first, digits only
+};
+
+/* ========= 2. PRODUCTS =========
+   Details below are taken from the packs and company artwork.
+   Any field can be added or removed. When lab-tested nicotine figures are ready, add for example:
+   nicotine: { en: "8 mg per pouch", ur: "فی تھیلی 8 ملی گرام" } */
+const PRODUCTS = [
+  { image: "images/scene-somint.webp", bg: "#d3e8f1", fg: "#0c2a3a", rule: "rgba(12,42,58,.25)",
+    name: { en: "Somint", ur: "سومنٹ" },
+    type: { en: "Filter tobacco, Cool Mint", ur: "فلٹر تمباکو، کول منٹ" },
+    ingredients: { en: "Tobacco, lime, water, menthol, oil spices, added flavour", ur: "تمباکو، چونا، پانی، مینتھول، آئل اسپائسز، اضافی فلیور" },
+    pack: { en: "Zip pack, 20 packs per box", ur: "زپ پیک، ایک ڈبے میں 20 پیک" },
+    company: { en: "Wafadar Tobacco", ur: "وفادار ٹوبیکو" } },
+  { image: "images/scene-chance-me.webp", bg: "#171311", fg: "#fbf3df", rule: "rgba(251,243,223,.25)",
+    name: { en: "Chance Me", ur: "چانس می" },
+    type: { en: "Filter tobacco", ur: "فلٹر تمباکو" },
+    contains: { en: "Tobacco and nicotine", ur: "تمباکو اور نکوٹین" },
+    pack: { en: "Zip pack", ur: "زپ پیک" },
+    company: { en: "Supreme International", ur: "سپریم انٹرنیشنل" },
+    since: { en: "2002", ur: "2002" },
+    trademark: { en: "TM # 838592", ur: "TM # 838592" } },
+  { image: "images/scene-rani.webp", bg: "#123520", fg: "#f4f6ee", rule: "rgba(244,246,238,.25)",
+    name: { en: "Rani", ur: "رانی" },
+    type: { en: "Filter khaini", ur: "فلٹر کھینی" },
+    contains: { en: "Tobacco and nicotine", ur: "تمباکو اور نکوٹین" },
+    pack: { en: "Sealed pack", ur: "سیل بند پیک" } }
+];
+
+/* ========= 3. TEXT ========= */
+const TEXT = {
+  en: {
+    warning: "WARNING: Tobacco is harmful to health. Nicotine is addictive.",
+    navProducts: "Products", navAbout: "About", navHealth: "Health", navFaq: "FAQs", navContact: "Contact",
+    heroText: "Product information from Wafadar Tobacco, Islamabad. For adults aged 18 and over only.", heroBtn: "View product information",
+    heroAlt: "Somint, Chance Me and Rani packs side by side",
+    productsTitle: "Product information", productsText: "All products contain tobacco and nicotine. None of them is a safe alternative to another tobacco product.",
+    thType: "Type", thIng: "Ingredients", thNic: "Nicotine", thPack: "Pack", thContains: "Contains", thCompany: "Name on pack", thSince: "Since", thTm: "Trademark", askNic: "Contact us about nicotine content.", askAll: "Contact us about ingredients and nicotine content.", wa: "WhatsApp", waBtn: "Message us on WhatsApp", menu: "Menu", adults: "Adults 18+ only", packAlt: "pack, front view",
+    filterTitle: "What “filter” means", filterText: "“Filter” describes the small pouch that holds the tobacco. The pouch keeps loose tobacco together.", filterNote: "It does not remove nicotine or make the product safer.",
+    filterAlt: "Illustration of a tobacco leaf, cut tobacco and two white pouches",
+    aboutTitle: "About the company", aboutText: "Wafadar Tobacco is based in Islamabad, Pakistan. This site covers three products: Somint, Chance Me and Rani.",
+    healthTitle: "Health information", health: ["Smokeless tobacco, including naswar and khaini, causes cancer.", "Nicotine is addictive.", "Do not use tobacco during pregnancy.", "Keep it away from children.", "If you want to quit, speak to a doctor."],
+    contactText: "For questions about the company or product contents:", lblPhone: "Phone", lblEmail: "Email", lblAddress: "Address", address: "Islamabad, Pakistan",
+    privacyText: "This website does not ask for personal details. Your language choice is saved on your device.",
+    noSale: "No sales on this website",
+    faqs: [
+      ["Can I order here?", "No. This website does not take orders or payments."],
+      ["Who is this site for?", "Adults aged 18 and over only."],
+      ["Are these products safe?", "No. All tobacco products are harmful, and nicotine is addictive."],
+      ["Is a filter pouch safer than loose tobacco?", "No. The pouch only holds the tobacco. The health risks remain."],
+      ["What do the products contain?", "See the details next to each product above, or contact us."],
+      ["How can I get in touch?", "Call, email or message us on WhatsApp:", "contact"]
+    ]
+  },
+  ur: {
+    warning: "انتباہ: تمباکو صحت کے لیے نقصان دہ ہے۔ نکوٹین نشہ آور ہے۔",
+    navProducts: "مصنوعات", navAbout: "تعارف", navHealth: "صحت", navFaq: "عام سوالات", navContact: "رابطہ",
+    heroText: "وفادار ٹوبیکو، اسلام آباد کی مصنوعات کی معلومات۔ صرف 18 سال یا اس سے زائد عمر کے افراد کے لیے۔", heroBtn: "مصنوعات کی معلومات دیکھیں",
+    heroAlt: "سومنٹ، چانس می اور رانی کے پیک ایک ساتھ",
+    productsTitle: "مصنوعات کی معلومات", productsText: "تمام مصنوعات میں تمباکو اور نکوٹین شامل ہے۔ ان میں سے کوئی بھی کسی دوسری تمباکو مصنوعات کا محفوظ متبادل نہیں۔",
+    thType: "قسم", thIng: "اجزاء", thNic: "نکوٹین", thPack: "پیک", thContains: "شامل ہے", thCompany: "پیک پر نام", thSince: "آغاز", thTm: "ٹریڈ مارک", askNic: "نکوٹین کی مقدار جاننے کے لیے ہم سے رابطہ کریں۔", askAll: "اجزاء اور نکوٹین کی مقدار جاننے کے لیے ہم سے رابطہ کریں۔", wa: "واٹس ایپ", waBtn: "واٹس ایپ پر رابطہ کریں", menu: "مینو", adults: "صرف 18 سال سے زائد عمر کے لیے", packAlt: "کا پیک، سامنے سے",
+    filterTitle: "”فلٹر“ کا مطلب", filterText: "”فلٹر“ سے مراد وہ چھوٹی تھیلی ہے جس میں تمباکو ہوتا ہے۔ یہ تھیلی تمباکو کو بکھرنے سے روکتی ہے۔", filterNote: "یہ نکوٹین ختم نہیں کرتی اور نہ ہی مصنوعات کو محفوظ بناتی ہے۔",
+    filterAlt: "تمباکو کا پتا، کٹا ہوا تمباکو اور دو سفید تھیلیاں، خاکہ",
+    aboutTitle: "کمپنی کا تعارف", aboutText: "وفادار ٹوبیکو اسلام آباد، پاکستان میں قائم ہے۔ اس ویب سائٹ پر تین مصنوعات کی معلومات ہیں: سومنٹ، چانس می اور رانی۔",
+    healthTitle: "صحت سے متعلق معلومات", health: ["بغیر دھوئیں والا تمباکو، بشمول نسوار اور کھینی، کینسر کا سبب بنتا ہے۔", "نکوٹین نشہ آور ہے۔", "حمل کے دوران تمباکو استعمال نہ کریں۔", "بچوں کی پہنچ سے دور رکھیں۔", "چھوڑنا چاہتے ہیں تو ڈاکٹر سے مشورہ کریں۔"],
+    contactText: "کمپنی یا مصنوعات کے اجزاء سے متعلق سوالات کے لیے:", lblPhone: "فون", lblEmail: "ای میل", lblAddress: "پتہ", address: "اسلام آباد، پاکستان",
+    privacyText: "یہ ویب سائٹ ذاتی معلومات نہیں مانگتی۔ زبان کا انتخاب آپ کے آلے پر محفوظ ہوتا ہے۔",
+    noSale: "اس ویب سائٹ پر فروخت نہیں ہوتی",
+    faqs: [
+      ["کیا میں یہاں آرڈر کر سکتا ہوں؟", "نہیں۔ یہ ویب سائٹ آرڈر یا ادائیگی قبول نہیں کرتی۔"],
+      ["یہ ویب سائٹ کس کے لیے ہے؟", "صرف 18 سال یا اس سے زائد عمر کے افراد کے لیے۔"],
+      ["کیا یہ مصنوعات محفوظ ہیں؟", "نہیں۔ تمباکو کی تمام مصنوعات نقصان دہ ہیں اور نکوٹین نشہ آور ہے۔"],
+      ["کیا فلٹر والی تھیلی کھلے تمباکو سے محفوظ ہے؟", "نہیں۔ تھیلی میں صرف تمباکو رکھا جاتا ہے۔ صحت کے خطرات برقرار رہتے ہیں۔"],
+      ["مصنوعات میں کیا شامل ہے؟", "اوپر ہر پروڈکٹ کے ساتھ دی گئی تفصیل دیکھیں یا ہم سے رابطہ کریں۔"],
+      ["میں آپ سے کیسے رابطہ کر سکتا ہوں؟", "فون، ای میل یا واٹس ایپ پر رابطہ کریں:", "contact"]
+    ]
+  }
+};
+
+/* ========= 4. SITE LOGIC (no changes needed) ========= */
+const $ = s => document.querySelector(s), $$ = s => document.querySelectorAll(s);
+const LINKS = {
+  tel: "tel:" + CONFIG.phone.replace(/\s/g, ""),
+  mail: "mailto:" + CONFIG.email,
+  wa: "https://wa.me/" + CONFIG.whatsapp
+};
+let lang = "en";
+try { if (localStorage.getItem("lang") === "ur") lang = "ur"; } catch {}
+
+function el(tag, text, props) { const e = document.createElement(tag); if (text) e.textContent = text; return Object.assign(e, props); }
+
+function productCard(p, t) {
+  const card = el("article", "", { className: "product" });
+  for (const k of ["bg", "fg", "rule"]) card.style.setProperty("--" + k, p[k]);
+  const wrap = el("div", "", { className: "wrap" }), info = el("div"), dl = el("dl");
+  for (const [label, key] of [["thType", "type"], ["thIng", "ingredients"], ["thContains", "contains"], ["thNic", "nicotine"], ["thPack", "pack"], ["thCompany", "company"], ["thSince", "since"], ["thTm", "trademark"]]) {
+    if (!p[key]) continue;
+    const row = el("div");
+    const dd = el("dd");
+    dd.append(el("bdi", p[key][lang]));
+    row.append(el("dt", t[label]), dd);
+    dl.append(row);
+  }
+  info.append(el("h3", p.name[lang]), dl);
+  if (!p.nicotine || !p.ingredients) {
+    const note = el("p");
+    note.append(el("a", p.ingredients ? t.askNic : t.askAll, { href: "#contact" }));
+    info.append(note);
+  }
+  wrap.append(el("img", "", { loading: "lazy", width: 1100, height: 1170, src: p.image, alt: p.name[lang] + " " + t.packAlt }), info);
+  card.append(wrap);
+  return card;
+}
+
+function render() {
+  const t = TEXT[lang];
+  document.documentElement.lang = lang;
+  document.documentElement.dir = lang === "ur" ? "rtl" : "ltr";
+  $$("[data-t]").forEach(e => e.textContent = t[e.dataset.t]);
+  $$("[data-c]").forEach(e => e.textContent = CONFIG[e.dataset.c]);
+  $$("[data-alt]").forEach(e => e.alt = t[e.dataset.alt]);
+  $$("[data-lang]").forEach(b => { b.textContent = lang === "ur" ? "English" : "اردو"; b.lang = lang === "ur" ? "en" : "ur"; });
+  $("#list").replaceChildren(...PRODUCTS.map(p => productCard(p, t)));
+  $("#healthList").replaceChildren(...t.health.map(x => el("li", x)));
+  $("#faqs").replaceChildren(...t.faqs.map(([q, a, extra]) => {
+    const d = el("details");
+    d.append(el("summary", q), el("p", a));
+    if (extra === "contact") {
+      const box = el("div", "", { className: "answer" });
+      for (const [key, text] of [["tel", CONFIG.phone], ["mail", CONFIG.email], ["wa", t.wa]]) {
+        const link = el("a", "", { href: LINKS[key] });
+        if (key === "wa") Object.assign(link, { target: "_blank", rel: "noopener" });
+        link.append(el("bdi", text, key === "wa" ? {} : { dir: "ltr" }));
+        box.append(link);
+      }
+      d.append(box);
+    }
+    return d;
+  }));
+  $("#names").replaceChildren(...PRODUCTS.map(p => el("span", p.name[lang])));
+}
+
+$$("[data-lang]").forEach(b => b.addEventListener("click", () => {
+  lang = lang === "en" ? "ur" : "en";
+  try { localStorage.setItem("lang", lang); } catch {}
+  render();
+}));
+
+function toggleMenu(open) {
+  $("#nav").classList.toggle("open", open);
+  $(".menu").setAttribute("aria-expanded", $("#nav").classList.contains("open"));
+}
+$(".menu").addEventListener("click", () => toggleMenu());
+$("#nav").addEventListener("click", e => { if (e.target.closest("a")) toggleMenu(false); });
+
+$$("[data-href]").forEach(a => a.href = LINKS[a.dataset.href]);
+// Hide the floating button while the contact section or footer is on screen
+const seen = new Set();
+const watch = new IntersectionObserver(entries => {
+  entries.forEach(e => e.isIntersecting ? seen.add(e.target) : seen.delete(e.target));
+  $(".float").hidden = seen.size > 0;
+});
+[$("#contact"), $("footer")].forEach(e => watch.observe(e));
+$("#year").textContent = new Date().getFullYear();
+render();
+</script>
+</body>
+</html>
